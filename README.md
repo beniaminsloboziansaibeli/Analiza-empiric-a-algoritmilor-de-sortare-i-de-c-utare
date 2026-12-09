@@ -1,21 +1,23 @@
-# Laboratoare UTM — Calculatoare și Rețele
+# UTM Labs — Computer Science & Networks
 
-Codul laboratoarelor mele de la **Universitatea Tehnică a Moldovei**, Facultatea Calculatoare, Informatică și Microelectronică (FCIM).
+Code from my labs at the **Technical University of Moldova** (UTM), Faculty of Computers, Informatics and Microelectronics (FCIM).
 
-| Disciplina | Laborator | Ce face |
+| Course | Lab | What it does |
 |---|---|---|
-| Structuri de date și algoritmi (SDA) | [lab4-arbore-binar](sda/lab4-arbore-binar) | Arbore binar cu meniu: adăugare, parcurgeri RSD/SRD/SDR, căutare, modificare |
-| SDA | [lab6-analiza-algoritmi](sda/lab6-analiza-algoritmi) | Analiza empirică a algoritmilor de sortare și căutare (timp de execuție pe date aleatoare) |
-| Matematică discretă (MD) | [lab1-grafuri](md/lab1-grafuri) | Gestiune grafuri: matrice de adiacență, listă de adiacență, matrice de incidență, conversii |
-| MD | [lab2-parcurgere-graf](md/lab2-parcurgere-graf) | Parcurgere în adâncime (DFS) și în lățime (BFS) cu stivă și coadă proprii |
-| MD | [lab3-drum-minim](md/lab3-drum-minim) | Drum minim și maxim: algoritmii Ford și Bellman–Kalaba |
-| MD | [lab4-flux-maxim](md/lab4-flux-maxim) | Fluxul maxim într-o rețea de transport |
-| Grafică pe calculator (GC) | [lab4-scena-3d](gc/lab4-scena-3d) | Scenă subacvatică 3D în p5.js cu modele OBJ animate |
-| Programare | [python-baza](python-baza) | Funcții de bază în Python: numere prime, factorial, salvare în fișier |
+| Data Structures & Algorithms (SDA) | [lab4-arbore-binar](sda/lab4-arbore-binar) | Binary tree with a menu: insert, pre/in/post-order traversal, search, update |
+| SDA | [lab6-analiza-algoritmi](sda/lab6-analiza-algoritmi) | Empirical analysis of sorting and searching algorithms (run time on random data) |
+| Discrete Mathematics (MD) | [lab1-grafuri](md/lab1-grafuri) | Graph management: adjacency matrix, adjacency list, incidence matrix, conversions |
+| MD | [lab2-parcurgere-graf](md/lab2-parcurgere-graf) | Depth-first (DFS) and breadth-first (BFS) traversal with a hand-written stack and queue |
+| MD | [lab3-drum-minim](md/lab3-drum-minim) | Shortest and longest paths: Ford and Bellman–Kalaba algorithms |
+| MD | [lab4-flux-maxim](md/lab4-flux-maxim) | Maximum flow in a transport network |
+| Computer Graphics (GC) | [lab4-scena-3d](gc/lab4-scena-3d) | Animated underwater 3D scene in p5.js with OBJ models |
+| Programming | [python-baza](python-baza) | Python basics: prime numbers, factorial, saving to a file |
 
-## Rulare
+## Running
 ```bash
 cd sda/lab4-arbore-binar && gcc *.c -o lab && ./lab
 cd md/lab1-grafuri && make && ./graf
 ```
-Scena 3D (`gc/lab4-scena-3d`) are nevoie de modelele `.obj` folosite la laborator; nu sunt incluse aici, pentru că sunt modele descărcate de la terți.
+The 3D scene (`gc/lab4-scena-3d`) needs the `.obj` models used in the lab; they are not included here because they are third-party downloads.
+
+The program output and comments are in Romanian.
