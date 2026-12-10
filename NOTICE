@@ -1,0 +1,8 @@
+The code in this repository is licensed under the MIT License (see LICENSE).
+The following parts are NOT covered by the MIT License:
+
+- Course material: the lab assignments (task statements, required algorithms and
+  program structure) come from courses at the Technical University of Moldova
+  (UTM), FCIM. They belong to their authors. Only my solution code is MIT.
+- The 3D models used by gc/lab4-scena-3d are third-party downloads and are not
+  included in this repository.

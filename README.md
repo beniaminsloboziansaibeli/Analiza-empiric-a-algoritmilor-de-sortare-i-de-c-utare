@@ -21,3 +21,7 @@ cd md/lab1-grafuri && make && ./graf
 The 3D scene (`gc/lab4-scena-3d`) needs the `.obj` models used in the lab; they are not included here because they are third-party downloads.
 
 The program output and comments are in Romanian.
+
+## License
+
+Code: MIT, see [LICENSE](LICENSE). See [NOTICE](NOTICE) for the course material, which is not covered.
